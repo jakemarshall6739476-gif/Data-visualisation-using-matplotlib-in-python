@@ -21,13 +21,13 @@ plt.xlabel("quarter")
 plt.ylabel("peak")
 plt.show()
 
-deaths = [10,100,200,300,400,500]
-blast_radius = [1000,1500,2000,2500,3000,3100]
+outgoings = [1,2,3,4,5,6,7]
+income = [1000,1500,2000,2500,3000,3100]
 
-plt.bar(deaths, blast_radius, color= "red", edgecolor= "black", linewidth= 2)
-plt.title("hiroshima")
-plt.xlabel("deaths")
-plt.ylabel("blastR (km)")
+plt.bar(outgoings, income, color= "red", edgecolor= "black", linewidth= 2)
+plt.title("out vs in")
+plt.xlabel("day")
+plt.ylabel("income")
 plt.show()
 
 brands = ["Lockheed", "general electric", "BAE systems", "northropGrumman", "Dassault"]
