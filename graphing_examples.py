@@ -21,7 +21,7 @@ plt.xlabel("quarter")
 plt.ylabel("peak")
 plt.show()
 
-outgoings = [1,2,3,4,5,6,7]
+day = [1,2,3,4,5,6,7]
 income = [1000,1500,2000,2500,3000,3100]
 
 plt.bar(outgoings, income, color= "red", edgecolor= "black", linewidth= 2)
